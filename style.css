@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+} 
+ 
+body {
+    margin: 0;
+    padding: 40px 20px;
+
+    font-family: Arial, sans-serif;
+    color: #1f2937;
+    background-color: #eef2f7;
+}
+
+.carte {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 24px;
+
+    background-color: white;
+    border: 1px solid #d1d5db;
+    border-radius: 12px;
+}
+.carte h1 {
+    margin-top: 0;
+    margin-bottom: 8px;
+
+    color: #1d4ed8;
+    font-size: 36px;
+}
+
+.carte h2 {
+    margin-top: 28px;
+    margin-bottom: 12px;
+
+    color: #37451;
+    font-size: 20px;
+    
+}
+
+.profession {
+    margin-top: 0;
+
+    color:#4b5563;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.carte p {
+    line-height: 1.6;
+
+}
+
+.carte ul {
+    padding-left: 24px;
+}
+
+.carte li {
+    margin-bottom: 8px;
+}
+
+.carte a {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 12px 20px;
+
+    color:white;
+    background-color: #2563eb;
+    border-radius: 8px;
+
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.carte a:hover {
+    background-color:#1d4ed8
+}
+
+.carte a:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
